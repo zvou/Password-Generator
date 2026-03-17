@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Bytesized&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+body {
+    font-family: "Saira Condensed", sans-serif;
+    font-weight: 500;
+    background-color: #7bbf93;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #08130c;
+    font-family: "Bytesized", monospace;
+    font-size: 3.5em;
+}
+
+p {
+    color: #284231;
+}
+
+div {
+    background-color: #d9f8e3;
+    padding: 50px;
+    padding-bottom: 20px;
+    padding-top: 5px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+input[type="number"] {
+    width: 50px;
+    padding: 5px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #5e9471;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #284231;
+}
+
+#password {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #08130c;
+}
+
